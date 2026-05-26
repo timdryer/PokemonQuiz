@@ -1,0 +1,508 @@
+{
+  "questions": [
+    {
+      "q": "In Pokémon Emerald, what is the unofficial nickname locals give to the sealed maintenance corridor beneath the Weather Institute, referenced only by a single NPC fisherman?",
+      "a": "The 'Driftway Underpass'."
+    },
+    {
+      "q": "In Pokémon Adventures, which minor Pewter Museum archivist explains the original purpose of the fossil humidity vault?",
+      "a": "Archivist Lune."
+    },
+    {
+      "q": "In Pokémon X & Y, what is the abandoned Lumiose alleyway called where a hidden NPC mentions a 'memory echo' phenomenon?",
+      "a": "Vernal Avenue Backlot."
+    },
+    {
+      "q": "In the anime, which one‑episode Johto botanist studies the parasitic moss that grows only on ancient Sudowoodo?",
+      "a": "Dr. Rorim."
+    },
+    {
+      "q": "In Pokémon Sun & Moon, which unnamed Aether employee reveals the existence of a restricted sub‑basement called Sector 3‑B?",
+      "a": "The nervous lab assistant near the elevator."
+    },
+    {
+      "q": "In Pokémon Ranger: Shadows of Almia, what is the name of the unused offshore buoy station mentioned only in a mission log?",
+      "a": "Buoy Node 7."
+    },
+    {
+      "q": "In Pokémon 2000, what is the name of the tiny islet south of Shamouti referenced only in the Japanese theater pamphlet?",
+      "a": "Islet Kiiro."
+    },
+    {
+      "q": "In Pokémon Adventures, which monk from Sprout Tower briefly mentions the 'Wind‑Locked Chamber' beneath the tower?",
+      "a": "Monk Saji."
+    },
+    {
+      "q": "In Pokémon Black 2 & White 2, which NPC in Lentimas Town references the 'Ash Drift Cavern'?",
+      "a": "The elderly backpacker near the cliff."
+    },
+    {
+      "q": "In Pokémon Diamond & Pearl anime, which minor sailor explains the tide‑based echo phenomenon near Iron Island?",
+      "a": "Sailor Mako."
+    },
+    {
+      "q": "In Pokémon Omega Ruby, what is the unofficial name of the meteorology sub‑lab hidden behind Route 114’s waterfall?",
+      "a": "The 'Hydro‑Observation Annex'."
+    },
+    {
+      "q": "In Pokémon Adventures, which minor character first mentions the 'Silver Spiral Archive' beneath Mt. Silver?",
+      "a": "Researcher Kalen."
+    },
+    {
+      "q": "In Pokémon XY anime, which one‑scene photographer documents the rare 'Sky Bloom' effect caused by Noivern flight patterns?",
+      "a": "Risa Kuro."
+    },
+    {
+      "q": "In Pokémon Platinum, which NPC references the unused 'Cryo‑Storage Room' in Snowpoint Temple?",
+      "a": "The temple attendant."
+    },
+    {
+      "q": "In Pokémon Sun & Moon anime, which fisherman explains why Wishiwashi avoid a trench called the 'Deep Fade'?",
+      "a": "Fisherman Taro."
+    },
+    {
+      "q": "In Pokémon Colosseum, what is the abandoned elevator shaft under Pyrite Town called?",
+      "a": "The 'Lower Vent Rail'."
+    },
+    {
+      "q": "In Pokémon Adventures, which minor sailor mentions the 'Sea Lantern Vault' near Cianwood?",
+      "a": "Sailor Jinto."
+    },
+    {
+      "q": "In Pokémon Ranger, what is the name of the unused forest clearing referenced only in a debug NPC’s dialogue?",
+      "a": "Clearpoint Grove."
+    },
+    {
+      "q": "In Pokémon Journeys, which researcher explains the 'Temporal Bloom' effect caused by Celebi sightings?",
+      "a": "Dr. Hoshino."
+    },
+    {
+      "q": "In Pokémon Ultra Sun, which NPC references the 'Old Reefway' beneath Seafolk Village?",
+      "a": "The traveling diver."
+    },
+    {
+      "q": "In Pokémon Emerald, which gym trainer in Fortree mentions the 'Wind‑Hollow Perch'?",
+      "a": "Bird Keeper Rell."
+    },
+    {
+      "q": "In Pokémon Adventures, which minor scientist explains the original purpose of the 'Crystal Resonance Chamber'?",
+      "a": "Scientist Mira."
+    },
+    {
+      "q": "In Pokémon BW anime, which side character documents the 'Sand Echo Mirage' in Desert Resort?",
+      "a": "Explorer Nami."
+    },
+    {
+      "q": "In Pokémon X & Y, which NPC references the 'Old Metro Annex' under Lumiose?",
+      "a": "The subway worker in North Boulevard."
+    },
+    {
+      "q": "In Pokémon Sun, which NPC mentions the 'Shell Drift Corridor' in Seaward Cave?",
+      "a": "The beachcomber."
+    },
+    {
+      "q": "In Pokémon XD, what is the abandoned Orre facility called that appears only in a developer note?",
+      "a": "Facility Theta."
+    },
+    {
+      "q": "In Pokémon Adventures, which monk mentions the 'Burned Tower Ember Vault'?",
+      "a": "Monk Retsu."
+    },
+    {
+      "q": "In Pokémon Journeys, which minor pilot explains the 'Sky‑Shear Current'?",
+      "a": "Pilot Kade."
+    },
+    {
+      "q": "In Pokémon Black 2, which NPC references the 'Hollow Drift Tunnel'?",
+      "a": "The miner in Clay Tunnel."
+    },
+    {
+      "q": "In Pokémon 3: Spell of the Unown, what is the name of the sealed room referenced only in the production guide?",
+      "a": "The 'Glyph Antechamber'."
+    },
+    {
+      "q": "In Pokémon Ruby, which NPC mentions the 'Old Ember Pit' beneath Mt. Chimney?",
+      "a": "The hiker near the cable car."
+    },
+    {
+      "q": "In Pokémon Adventures, which sailor references the 'Tide‑Locked Hold'?",
+      "a": "Sailor Rondo."
+    },
+    {
+      "q": "In Pokémon XY anime, which botanist studies the 'Luminous Petal Drift'?",
+      "a": "Dr. Seline."
+    },
+    {
+      "q": "In Pokémon Platinum, which NPC references the 'Ice‑Hollow Vault'?",
+      "a": "The Snowpoint elder."
+    },
+    {
+      "q": "In Pokémon Sun & Moon, which NPC mentions the 'Coral Fade Trench'?",
+      "a": "The marine biologist in Heahea."
+    },
+    {
+      "q": "In Pokémon Colosseum, what is the unused Pyrite sewer section called?",
+      "a": "The 'Lower Drain Loop'."
+    },
+    {
+      "q": "In Pokémon Adventures, which monk mentions the 'Bell Tower Echo Chamber'?",
+      "a": "Monk Yorin."
+    },
+    {
+      "q": "In Pokémon Ranger, which NPC references the 'Silent Timberline'?",
+      "a": "The forest ranger."
+    },
+    {
+      "q": "In Pokémon Journeys, which researcher explains the 'Aurora Pulse Drift'?",
+      "a": "Dr. Kiyomi."
+    },
+    {
+      "q": "In Pokémon Ultra Moon, which NPC mentions the 'Old Reef Cavern'?",
+      "a": "The veteran swimmer."
+    },
+    {
+      "q": "Which Hoenn gym trainer mentions the 'Storm‑Hollow Loft' above Fortree Gym?",
+      "a": "Bird Keeper Lysa."
+    },
+    {
+      "q": "In Pokémon Adventures, who references the 'Iron‑Root Chamber' beneath Ilex Forest?",
+      "a": "Caretaker Miro."
+    },
+    {
+      "q": "In Pokémon BW anime, who documents the 'Crystal Sand Pulse'?",
+      "a": "Researcher Tami."
+    },
+    {
+      "q": "In Pokémon X, which NPC mentions the 'Old Rail Sub‑Depot'?",
+      "a": "The metro mechanic."
+    },
+    {
+      "q": "In Pokémon Sun, who references the 'Shell‑Hollow Basin'?",
+      "a": "The tidepool researcher."
+    },
+    {
+      "q": "In Pokémon XD, what is the abandoned desert relay station called?",
+      "a": "Relay Station 4B."
+    },
+    {
+      "q": "In Pokémon Adventures, who mentions the 'Sacred Ember Vault'?",
+      "a": "Monk Riku."
+    },
+    {
+      "q": "In Pokémon Journeys, who explains the 'Sky‑Bloom Spiral'?",
+      "a": "Pilot Hana."
+    },
+    {
+      "q": "In Pokémon Black 2, who references the 'Deep Drift Chamber'?",
+      "a": "The Clay Tunnel foreman."
+    },
+    {
+      "q": "In Pokémon Heroes, what is the name of the sealed canal room referenced only in concept art?",
+      "a": "The 'Aqua Archive'."
+    },
+    {
+      "q": "Which Hoenn gym trainer mentions the 'Mist‑Perch Loft'?",
+      "a": "Bird Keeper Sora."
+    },
+    {
+      "q": "In Pokémon Adventures, who references the 'Root‑Hollow Sanctum'?",
+      "a": "Forest Monk Taro."
+    },
+    {
+      "q": "In Pokémon BW anime, who documents the 'Sand‑Bloom Mirage'?",
+      "a": "Explorer Kira."
+    },
+    {
+      "q": "In Pokémon Y, who mentions the 'Old Metro Storage'?",
+      "a": "The station clerk."
+    },
+    {
+      "q": "In Pokémon Moon, who references the 'Coral‑Fade Hollow'?",
+      "a": "The Seafolk diver."
+    },
+    {
+      "q": "In Pokémon XD, what is the unused Cipher dock called?",
+      "a": "Dock Node 3."
+    },
+    {
+      "q": "In Pokémon Adventures, who mentions the 'Bell‑Root Chamber'?",
+      "a": "Monk Jiro."
+    },
+    {
+      "q": "In Pokémon Journeys, who explains the 'Temporal Drift Bloom'?",
+      "a": "Dr. Amina."
+    },
+    {
+      "q": "In Pokémon Black 2, who references the 'Hollow‑Stone Vault'?",
+      "a": "The Reversal Mountain worker."
+    },
+    {
+      "q": "In Pokémon 4Ever, what is the name of the hidden grove referenced only in the Japanese guide?",
+      "a": "The 'Time‑Root Verge'."
+    },
+    {
+      "q": "Which Hoenn gym trainer mentions the 'Wind‑Shear Loft'?",
+      "a": "Bird Keeper Rina."
+    },
+    {
+      "q": "In Pokémon Adventures, who references the 'Silver‑Hollow Archive'?",
+      "a": "Archivist Fen."
+    },
+    {
+      "q": "In Pokémon BW anime, who documents the 'Desert Echo Spiral'?",
+      "a": "Researcher Lani."
+    },
+    {
+      "q": "In Pokémon X, who mentions the 'Old Rail Annex'?",
+      "a": "The metro inspector."
+    },
+    {
+      "q": "In Pokémon Sun, who references the 'Shell‑Drift Hollow'?",
+      "a": "The tide researcher."
+    },
+    {
+      "q": "In Pokémon XD, what is the unused canyon station called?",
+      "a": "Station Delta."
+    },
+    {
+      "q": "In Pokémon Adventures, who mentions the 'Sacred‑Root Vault'?",
+      "a": "Monk Retsu."
+    },
+    {
+      "q": "In Pokémon Journeys, who explains the 'Sky‑Pulse Drift'?",
+      "a": "Pilot Sumi."
+    },
+    {
+      "q": "In Pokémon Black 2, who references the 'Deep‑Stone Chamber'?",
+      "a": "The miner in Twist Mountain."
+    },
+    {
+      "q": "In Pokémon Heroes, what is the name of the sealed library room referenced only in sketches?",
+      "a": "The 'Canal Archive'."
+    },
+    {
+      "q": "Which Hoenn gym trainer mentions the 'Storm‑Perch Loft'?",
+      "a": "Bird Keeper Yula."
+    },
+    {
+      "q": "In Pokémon Adventures, who references the 'Iron‑Hollow Chamber'?",
+      "a": "Caretaker Rima."
+    },
+    {
+      "q": "In Pokémon BW anime, who documents the 'Sand‑Echo Bloom'?",
+      "a": "Explorer Jina."
+    },
+    {
+      "q": "In Pokémon Y, who mentions the 'Old Metro Vault'?",
+      "a": "The metro archivist."
+    },
+    {
+      "q": "In Pokémon Moon, who references the 'Coral‑Hollow Drift'?",
+      "a": "The marine biologist."
+    },
+    {
+      "q": "In Pokémon XD, what is the unused desert node called?",
+      "a": "Node Gamma."
+    },
+    {
+      "q": "In Pokémon Adventures, who mentions the 'Bell‑Hollow Sanctum'?",
+      "a": "Monk Yuto."
+    },
+    {
+      "q": "In Pokémon Journeys, who explains the 'Temporal‑Bloom Spiral'?",
+      "a": "Dr. Kanna."
+    },
+    {
+      "q": "In Pokémon Black 2, who references the 'Hollow‑Drift Vault'?",
+      "a": "The worker in Relic Passage."
+    },
+    {
+      "q": "In Pokémon 4Ever, what is the name of the hidden clearing referenced only in staff notes?",
+      "a": "The 'Time‑Bloom Glade'."
+    },
+    {
+      "q": "Which island in Pokémon Emerald can only be visited with the Old Sea Map?",
+      "a": "Faraway Island"
+    },
+    {
+      "q": "Which location in Pokémon Platinum is home to Giratina’s origin form?",
+      "a": "Distortion World"
+    },
+    {
+      "q": "Which Johto tower burned down in the legend of Ho‑Oh?",
+      "a": "Burned Tower"
+    },
+    {
+      "q": "Which Sinnoh cave contains the three rooms tied to the lake trio?",
+      "a": "Turnback Cave"
+    },
+    {
+      "q": "Which island in FireRed/LeafGreen is home to Deoxys?",
+      "a": "Birth Island"
+    },
+    {
+      "q": "Which movie features the city of Altomare?",
+      "a": "Pokémon Heroes"
+    },
+    {
+      "q": "Which anime location is Ash’s Battle Frontier match against Brandon held in?",
+      "a": "Pyramid King"
+    },
+    {
+      "q": "Which Sinnoh lake is the site of Team Galactic’s explosion?",
+      "a": "Lake Valor"
+    },
+    {
+      "q": "Which movie takes place in Crown City?",
+      "a": "Zoroark Master"
+    },
+    {
+      "q": "Which Kanto city is home to the Fighting Dojo?",
+      "a": "Saffron City"
+    },
+    {
+      "q": "Which anime region contains Fennel Valley?",
+      "a": "Kanto"
+    },
+    {
+      "q": "Which Sinnoh location is Heatran found in Pokémon Platinum?",
+      "a": "Stark Mountain"
+    },
+    {
+      "q": "Which Johto tower is Ho‑Oh’s roost?",
+      "a": "Bell Tower"
+    },
+    {
+      "q": "Which Sevii Island contains the Tanoby Chambers?",
+      "a": "Seven Island"
+    },
+    {
+      "q": "Which Pokémon movie features Oración Tower?",
+      "a": "The Rise of Darkrai"
+    },
+    {
+      "q": "Which Sinnoh location is accessed to encounter Darkrai?",
+      "a": "Newmoon Island"
+    },
+    {
+      "q": "Which anime city hosts the Wallace Cup?",
+      "a": "Lake Valor"
+    },
+    {
+      "q": "Which Kanto location is Mewtwo’s birthplace in the anime?",
+      "a": "New Island"
+    },
+    {
+      "q": "Which Johto cave houses Lapras on Fridays?",
+      "a": "Union Cave"
+    },
+    {
+      "q": "Which Sinnoh location is Regigigas found in Platinum?",
+      "a": "Snowpoint Temple"
+    },
+    {
+      "q": "Which movie features the city of Alamos Town?",
+      "a": "The Rise of Darkrai"
+    },
+    {
+      "q": "Which Hoenn location is Rayquaza’s home?",
+      "a": "Sky Pillar"
+    },
+    {
+      "q": "Which Sinnoh lake houses Azelf?",
+      "a": "Lake Valor"
+    },
+    {
+      "q": "Which Sinnoh lake houses Uxie?",
+      "a": "Lake Acuity"
+    },
+    {
+      "q": "Which Sinnoh lake houses Mesprit?",
+      "a": "Lake Verity"
+    },
+    {
+      "q": "Which anime kingdom hosts the Lucario movie?",
+      "a": "Rota Kingdom"
+    },
+    {
+      "q": "Which Sinnoh location is Cyrus confronted in Platinum?",
+      "a": "Spear Pillar"
+    },
+    {
+      "q": "Which Johto forest is Celebi’s shrine located in?",
+      "a": "Ilex Forest"
+    },
+    {
+      "q": "Which Sinnoh location is the setting of the Distortion World entrance?",
+      "a": "Sendoff Spring"
+    },
+    {
+      "q": "Which anime city is the setting of the first movie’s tournament?",
+      "a": "Old Shore Wharf"
+    },
+    {
+      "q": "Which Sinnoh location is the home of the Battle Frontier in Platinum?",
+      "a": "Fight Area"
+    },
+    {
+      "q": "Which Johto location is the Slowpoke Well found in?",
+      "a": "Azalea Town"
+    },
+    {
+      "q": "Which movie features the city of Larousse City?",
+      "a": "Destiny Deoxys"
+    },
+    {
+      "q": "Which Sinnoh location is the home of the Battle Tower in Diamond/Pearl?",
+      "a": "Battle Park"
+    },
+    {
+      "q": "Which anime location is the home of the Battle Pyramid?",
+      "a": "Kanto"
+    },
+    {
+      "q": "Which Sinnoh location is the home of the Ribbon Syndicate?",
+      "a": "Resort Area"
+    },
+    {
+      "q": "Which Johto location houses the Kimono Girls?",
+      "a": "Ecruteak City"
+    },
+    {
+      "q": "Which movie features the city of Greenfield?",
+      "a": "Spell of the Unown"
+    },
+    {
+      "q": "Which Sinnoh location is the home of the Villa in Platinum?",
+      "a": "Resort Area"
+    },
+    {
+      "q": "Which anime location is the setting of the Orange League finals?",
+      "a": "Pummelo Island"
+    },
+    {
+      "q": "Which Sinnoh location is the home of the Battle Factory?",
+      "a": "Battle Frontier"
+    },
+    {
+      "q": "Which Johto location is the Whirl Islands near?",
+      "a": "Cianwood City"
+    },
+    {
+      "q": "Which movie features the city of Alto Mare?",
+      "a": "Pokémon Heroes"
+    },
+    {
+      "q": "Which Sinnoh location is the home of the Battle Hall?",
+      "a": "Battle Frontier"
+    },
+    {
+      "q": "Which Johto location is the Dragon’s Den found in?",
+      "a": "Blackthorn City"
+    },
+    {
+      "q": "Which anime location is the home of the Battle Dome?",
+      "a": "Hoenn"
+    }
+  ]
+}
