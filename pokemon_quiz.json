@@ -503,6 +503,202 @@
     {
       "q": "Which anime location is the home of the Battle Dome?",
       "a": "Hoenn"
+    },
+     {
+      "q": "Which Pokémon is said to be Gengar's shadow according to early Pokédex entries?",
+      "a": "Clefable"
+    },
+    {
+      "q": "What must detach from Slowbro for it to devolve back into Slowpoke?",
+      "a": "Shellder"
+    },
+    {
+      "q": "How many tails does Ninetales have according to its Pokédex lore?",
+      "a": "Nine"
+    },
+    {
+      "q": "Which emotion is said to trigger Magikarp's evolution into Gyarados?",
+      "a": "Rage"
+    },
+    {
+      "q": "Which ability allowed Lapras to understand human speech in early Pokédex entries?",
+      "a": "Telepathy"
+    },
+    {
+      "q": "Whose skull does Cubone famously wear?",
+      "a": "Mother"
+    },
+    {
+      "q": "Which baby Pokémon is always found in Kangaskhan's pouch?",
+      "a": "Joey"
+    },
+    {
+      "q": "Which item is Voltorb believed to resemble due to its origin?",
+      "a": "Poké Ball"
+    },
+    {
+      "q": "Which weather condition reveals Sudowoodo is not actually a tree?",
+      "a": "Rain"
+    },
+    {
+      "q": "Which item can Shuckle produce inside its shell under rare conditions?",
+      "a": "Berry Juice"
+    },
+    {
+      "q": "Which item can Shuckle produce if left long enough with berries?",
+      "a": "Rare Candy"
+    },
+    {
+      "q": "Which move is the only one Smeargle naturally learns?",
+      "a": "Sketch"
+    },
+    {
+      "q": "How many forms does Unown have based on the alphabet and symbols?",
+      "a": "28"
+    },
+    {
+      "q": "Which Pokémon is famously incompatible with Wailord in the daycare despite their size difference?",
+      "a": "Skitty"
+    },
+    {
+      "q": "Which mineral do Sableye's eyes resemble?",
+      "a": "Gems"
+    },
+    {
+      "q": "Which creature is Mawile's second mouth inspired by?",
+      "a": "Futakuchi-onna"
+    },
+    {
+      "q": "Which real-world creature inspired Relicanth's design?",
+      "a": "Coelacanth"
+    },
+    {
+      "q": "Which weather condition changes Castform into its Rainy Form?",
+      "a": "Rain"
+    },
+    {
+      "q": "Which weather condition changes Castform into its Sunny Form?",
+      "a": "Sun"
+    },
+    {
+      "q": "Which weather condition changes Castform into its Snowy Form?",
+      "a": "Hail"
+    },
+    {
+      "q": "Which weather condition causes Cherrim to open into its Sunshine Form?",
+      "a": "Sun"
+    },
+    {
+      "q": "Which day of the week does Drifloon appear outside the Valley Windworks?",
+      "a": "Friday"
+    },
+    {
+      "q": "Which energy does Lucario sense to read thoughts?",
+      "a": "Aura"
+    },
+    {
+      "q": "Which feature allowed Chatot to mimic real human speech in Gen 4?",
+      "a": "Microphone"
+    },
+    {
+      "q": "Which type does Rotom become in its Fan Form?",
+      "a": "Flying"
+    },
+    {
+      "q": "Which type does Rotom become in its Heat Form?",
+      "a": "Fire"
+    },
+    {
+      "q": "Which type does Rotom become in its Wash Form?",
+      "a": "Water"
+    },
+    {
+      "q": "Which type does Rotom become in its Frost Form?",
+      "a": "Ice"
+    },
+    {
+      "q": "Which type does Rotom become in its Mow Form?",
+      "a": "Grass"
+    },
+    {
+      "q": "Which mechanic allows Zorua to disguise itself as another Pokémon?",
+      "a": "Illusion"
+    },
+    {
+      "q": "Which mechanic allows Zoroark to disguise itself as the last Pokémon in the party?",
+      "a": "Illusion"
+    },
+    {
+      "q": "Which mechanic allows Furfrou to change its appearance?",
+      "a": "Grooming"
+    },
+    {
+      "q": "Which real-world factor determines Vivillon's wing pattern?",
+      "a": "Region"
+    },
+    {
+      "q": "Which stat does Aegislash swap between its forms?",
+      "a": "Defense"
+    },
+    {
+      "q": "Which stat does Aegislash swap between its forms?",
+      "a": "Attack"
+    },
+    {
+      "q": "Which condition causes Minior to shed its shell and reveal its core?",
+      "a": "Low HP"
+    },
+    {
+      "q": "Which level is required for Wishiwashi to enter School Form?",
+      "a": "20"
+    },
+    {
+      "q": "Which item is Komala always holding in its artwork?",
+      "a": "Log"
+    },
+    {
+      "q": "Which Pokémon does Mimikyu's disguise resemble?",
+      "a": "Pikachu"
+    },
+    {
+      "q": "Which item changes Oricorio's form?",
+      "a": "Nectar"
+    },
+    {
+      "q": "Which item is required to evolve an authentic Sinistea?",
+      "a": "Chipped Pot"
+    },
+    {
+      "q": "Which item is required to evolve a phony Sinistea?",
+      "a": "Cracked Pot"
+    },
+    {
+      "q": "Which authenticity mark appears on real Polteageist?",
+      "a": "Stamp"
+    },
+    {
+      "q": "Which mechanic determines whether Toxel becomes Amped or Low Key?",
+      "a": "Nature"
+    },
+    {
+      "q": "Which color stripe distinguishes Basculin's forms?",
+      "a": "Red"
+    },
+    {
+      "q": "Which color stripe distinguishes Basculin's forms?",
+      "a": "Blue"
+    },
+    {
+      "q": "Which form of Gimmighoul is found wandering in the overworld?",
+      "a": "Roaming"
+    },
+    {
+      "q": "Which form of Gimmighoul is found inside chests?",
+      "a": "Chest"
+    },
+    {
+      "q": "How many coins are required to evolve Gimmighoul into Gholdengo?",
+      "a": "999"
     }
   ]
 }
